@@ -1,0 +1,62 @@
+# Configuratie locala
+.env*
+*.env
+*.env.*
+*.yaml
+*.yml
+.local/
+.envrc
+.npmrc
+.pypirc
+.netrc
+
+# Chei, certificate si fisiere de acces
+.ssh/
+.aws/
+.secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+credentials*.json
+service-account*.json
+secrets*.json
+
+# Date locale si arhive
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+*.zip
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# Next.js si npm
+node_modules/
+.next/
+out/
+next-env.d.ts
+/frontend/*.md
+!/frontend/README.md
+*.tsbuildinfo
+*.log
+
+# Editor si sistem
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
